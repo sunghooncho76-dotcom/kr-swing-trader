@@ -1,0 +1,8 @@
+requests>=2.31
+pandas>=2.1
+pyarrow>=14.0
+python-dotenv>=1.0
+SQLAlchemy>=2.0
+psycopg2-binary>=2.9      # Railway Postgres 드라이버
+websocket-client>=1.7
+streamlit>=1.36           # 대시보드(웹 서비스)
